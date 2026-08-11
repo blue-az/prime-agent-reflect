@@ -1,0 +1,6 @@
+upstream: https://github.com/PrimeIntellect-ai/prime-agent.git
+branch: main
+pinned_sha: 47dccfad4c0e71cd357f12d233ac44cc803af8c5
+pinned_at_utc: 2026-08-11
+mirror_purpose: Stewie Reflect owner's manual base (blue-az)
+license: MIT (see LICENSE)
